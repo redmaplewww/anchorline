@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "anchorline"
+version = "1.2.0"
+description = "AnchorLine 基线主航道 — AI 开发最高基线、审核焦点驱动三视角基线工作台、刀刃契约与双宿主防漂移治理插件"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "AnchorLine Governance" }]
+dependencies = []
+
+[project.scripts]
+anchorline = "anchorline.cli:main"
+anchorline-mcp = "anchorline.mcp_server:run_stdio_server"
+
+[tool.setuptools.packages.find]
+include = ["anchorline*"]

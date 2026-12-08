@@ -1,0 +1,18 @@
+{
+  "name": "anchorline",
+  "displayName": "AnchorLine 基线主航道",
+  "version": "1.2.0",
+  "description": "AI 开发最高基线与三维耦合项目治理插件：桌面右下角多 Session 跟随模块热力领航卡（M 档 4 列模块热力矩阵·L 档三层贝塞尔拓扑·S 条·贴边耳标）、127.0.0.1 审核焦点驱动三视角基线工作台（首屏 P0/P1 规则⟷代码 Diff 审核台·双聚光灯架构全景画布·五子页基线底账·右侧同源源码抽屉）、刀刃契约与 AGY/ZCode 双宿主防漂移守护。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "为当前项目建立 AnchorLine 最高基线，配置三维耦合与刀刃契约，生成 SVG/Mermaid 架构图档并拉起三视角基线工作台",
+    "在桌面右下角常驻多 Session 跟随 Corner HUD，查看模块热力矩阵、双刻度进度、当前焦点与 8 关门禁灯",
+    "打开 127.0.0.1 审核焦点驱动三视角基线工作台，审阅本轮 P0/P1 规则⟷代码 Diff 与架构全景聚光灯",
+    "审计刚才的改动：改了哪些内容、产品使用逻辑变没变、8 项工作路径门禁合不合格",
+    "我怀疑当前的软件工作流程或系统提示词偏离了原设计，帮我检索参照排障库并对比双栏 Diff"
+  ],
+  "author": {
+    "name": "AnchorLine Governance"
+  },
+  "disabled": false
+}

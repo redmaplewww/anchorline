@@ -1,0 +1,479 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="al-svg-root" viewBox="0 0 1440 1868" width="1440" height="1868" role="img" aria-labelledby="master-mindmap-title master-mindmap-desc" data-source-sha256="57d63d4415820e96efa2d43d3251128d3f2c4c8b65034e34201d4594a9fdd0fd" data-svg-sha256="15d15b6d80d359b65e469e1d80d141e0083061f61a847f2deea26c9f6de7fa46" data-generated-at="2026-12-08T17:15:43+00:00">
+  <title id="master-mindmap-title">AnchorLine 基线主航道 · 全景思维导图（点击任一节点查看完整白话说明）</title>
+  <desc id="master-mindmap-desc">左翼看『对用户的产品价值与核心编排规则』，右翼看『落地的代码模块划分、阶段里程碑与不可逾越红线』。</desc>
+  <defs><style>.al-svg-root { --al-paper: #FAFAFA; --al-surface: #FFFFFF; --al-lane_prd: #F0FDFA; --al-lane_prd_stroke: #99F6E4; --al-lane_fn: #EEF2FF; --al-lane_fn_stroke: #C7D2FE; --al-lane_cd: #F8FAFC; --al-lane_cd_stroke: #CBD5E1; --al-ink: #18181B; --al-muted: #52525B; --al-faint: #71717A; --al-rule: #D4D4D8; --al-accent: #0F766E; --al-accent_tint: #CCFBF1; --al-indigo: #4338CA; --al-indigo_tint: #E0E7FF; --al-verified: #15803D; --al-verified_tint: #DCFCE7; --al-active: #B45309; --al-active_tint: #FEF3C7; --al-drift: #B91C1C; --al-drift_tint: #FEE2E2; --al-planned: #52525B; --al-planned_tint: #F4F4F5; --al-polish: #7C3AED; --al-polish_tint: #EDE9FE; } [data-theme="dark"] .al-svg-root { --al-paper: #0B1220; --al-surface: #111827; --al-lane_prd: #0E2A28; --al-lane_prd_stroke: #134E4A; --al-lane_fn: #1E1B4B; --al-lane_fn_stroke: #3730A3; --al-lane_cd: #0F172A; --al-lane_cd_stroke: #334155; --al-ink: #E5E7EB; --al-muted: #9CA3AF; --al-faint: #94A3B8; --al-rule: #374151; --al-accent: #2DD4BF; --al-accent_tint: #134E4A; --al-indigo: #818CF8; --al-indigo_tint: #312E81; --al-verified: #4ADE80; --al-verified_tint: #14532D; --al-active: #FBBF24; --al-active_tint: #78350F; --al-drift: #F87171; --al-drift_tint: #7F1D1D; --al-planned: #9CA3AF; --al-planned_tint: #1F2937; --al-polish: #A78BFA; --al-polish_tint: #312E81; } .al-svg-root text { font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif; } .al-svg-root .mono { font-family: 'Cascadia Mono', Consolas, 'SFMono-Regular', monospace; } .al-svg-root .svg-node { cursor: pointer; transition: opacity 0.16s ease; } .al-svg-root .svg-node:hover rect.card-main { stroke-width: 2.4px; filter: drop-shadow(0 2px 6px rgba(15,118,110,0.16)); } .al-svg-root .svg-node.node-selected rect.card-main { stroke: #0F766E !important; stroke-width: 3px !important; }</style></defs>
+  <rect x="0" y="0" width="1440" height="1868" fill="var(--al-paper, #FAFAFA)"/>
+  <text x="48" y="42" font-size="18" font-weight="700" fill="var(--al-ink, #18181B)">AnchorLine 基线主航道 · 全景思维导图（点击任一节点查看完整白话说明）</text>
+  <text x="48" y="66" font-size="12" fill="var(--al-muted, #52525B)">左翼看『对用户的产品价值与核心编排规则』，右翼看『落地的代码模块划分、阶段里程碑与不可逾越红线』。</text>
+  <path d="M 596.0 942.0 C 569.6 942.0, 574.4 398.0, 548.0 398.0" fill="none" stroke="var(--al-accent, #0F766E)" stroke-width="2.2"/>
+  <path d="M 388.0 398.0 C 368.0 398.0, 368.0 134.0, 348.0 134.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 388.0 398.0 C 368.0 398.0, 368.0 222.0, 348.0 222.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 388.0 398.0 C 368.0 398.0, 368.0 310.0, 348.0 310.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 388.0 398.0 C 368.0 398.0, 368.0 398.0, 348.0 398.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 388.0 398.0 C 368.0 398.0, 368.0 486.0, 348.0 486.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 388.0 398.0 C 368.0 398.0, 368.0 574.0, 348.0 574.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 388.0 398.0 C 368.0 398.0, 368.0 662.0, 348.0 662.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 596.0 942.0 C 569.6 942.0, 574.4 1266.0, 548.0 1266.0" fill="none" stroke="var(--al-indigo, #4338CA)" stroke-width="2.2"/>
+  <path d="M 388.0 1266.0 C 368.0 1266.0, 368.0 782.0, 348.0 782.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 388.0 1266.0 C 368.0 1266.0, 368.0 870.0, 348.0 870.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 388.0 1266.0 C 368.0 1266.0, 368.0 958.0, 348.0 958.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 388.0 1266.0 C 368.0 1266.0, 368.0 1046.0, 348.0 1046.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 388.0 1266.0 C 368.0 1266.0, 368.0 1134.0, 348.0 1134.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 388.0 1266.0 C 368.0 1266.0, 368.0 1222.0, 348.0 1222.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 388.0 1266.0 C 368.0 1266.0, 368.0 1310.0, 348.0 1310.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 388.0 1266.0 C 368.0 1266.0, 368.0 1398.0, 348.0 1398.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 388.0 1266.0 C 368.0 1266.0, 368.0 1486.0, 348.0 1486.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 388.0 1266.0 C 368.0 1266.0, 368.0 1574.0, 348.0 1574.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 388.0 1266.0 C 368.0 1266.0, 368.0 1662.0, 348.0 1662.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 388.0 1266.0 C 368.0 1266.0, 368.0 1750.0, 348.0 1750.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 844.0 942.0 C 870.4 942.0, 865.6 574.0, 892.0 574.0" fill="none" stroke="#0369A1" stroke-width="2.2"/>
+  <path d="M 1052.0 574.0 C 1072.0 574.0, 1072.0 134.0, 1092.0 134.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 1052.0 574.0 C 1072.0 574.0, 1072.0 222.0, 1092.0 222.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 1052.0 574.0 C 1072.0 574.0, 1072.0 310.0, 1092.0 310.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 1052.0 574.0 C 1072.0 574.0, 1072.0 398.0, 1092.0 398.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 1052.0 574.0 C 1072.0 574.0, 1072.0 486.0, 1092.0 486.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 1052.0 574.0 C 1072.0 574.0, 1072.0 574.0, 1092.0 574.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 1052.0 574.0 C 1072.0 574.0, 1072.0 662.0, 1092.0 662.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 1052.0 574.0 C 1072.0 574.0, 1072.0 750.0, 1092.0 750.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 1052.0 574.0 C 1072.0 574.0, 1072.0 838.0, 1092.0 838.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 1052.0 574.0 C 1072.0 574.0, 1072.0 926.0, 1092.0 926.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 1052.0 574.0 C 1072.0 574.0, 1072.0 1014.0, 1092.0 1014.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 844.0 942.0 C 870.4 942.0, 865.6 1442.0, 892.0 1442.0" fill="none" stroke="var(--al-drift, #B91C1C)" stroke-width="2.2"/>
+  <path d="M 1052.0 1442.0 C 1072.0 1442.0, 1072.0 1134.0, 1092.0 1134.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 1052.0 1442.0 C 1072.0 1442.0, 1072.0 1222.0, 1092.0 1222.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 1052.0 1442.0 C 1072.0 1442.0, 1072.0 1310.0, 1092.0 1310.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 1052.0 1442.0 C 1072.0 1442.0, 1072.0 1398.0, 1092.0 1398.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 1052.0 1442.0 C 1072.0 1442.0, 1072.0 1486.0, 1092.0 1486.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 1052.0 1442.0 C 1072.0 1442.0, 1072.0 1574.0, 1092.0 1574.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 1052.0 1442.0 C 1072.0 1442.0, 1072.0 1662.0, 1092.0 1662.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <path d="M 1052.0 1442.0 C 1072.0 1442.0, 1072.0 1750.0, 1092.0 1750.0" fill="none" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.5"/>
+  <rect x="596.0" y="888.0" width="248" height="108" rx="8" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-accent, #0F766E)" stroke-width="2.6"/>
+  <rect x="596.0" y="888.0" width="248" height="6" rx="3" fill="var(--al-accent, #0F766E)"/>
+  <text x="720.0" y="922.0" text-anchor="middle" font-size="15" font-weight="700" fill="var(--al-ink, #18181B)">AnchorLine 基线主航道</text>
+  <text x="720.0" y="944.0" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="var(--al-accent, #0F766E)">综合 98.9% (验真 95.7%)</text>
+  <text x="720.0" y="964.0" text-anchor="middle" font-size="11" fill="var(--al-muted, #52525B)">产品 7 · 功能 8 · 代码 11</text>
+  <text x="720.0" y="982.0" text-anchor="middle" font-size="10.5" fill="var(--al-accent, #0F766E)">滚轮缩放 · 按住拖拽 · 点击节点看详解</text>
+  <rect x="388.0" y="378.0" width="160" height="40" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-accent, #0F766E)" stroke-width="1.8"/>
+  <text x="468.0" y="403.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--al-accent, #0F766E)">1. 产品场景与动线</text>
+  <g class="svg-node" data-node-id="PRD-001">
+    <title>PRD-001 · UL-01 立项三维建线·双格式图档审阅与网页端一键定锁 — 点击查看详细解释</title>
+    <rect class="card-main" x="12.0" y="96.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="12.0" y="96.0" width="5" height="76" rx="2" fill="var(--al-verified, #15803D)"/>
+    <text x="24.0" y="114.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-verified, #15803D)">PRD-001</text>
+    <rect x="270.0" y="102.0" width="68" height="15" rx="3" fill="var(--al-verified_tint, #DCFCE7)"/>
+    <text x="304.0" y="113.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-verified, #15803D)">已验真</text>
+    <text x="24.0" y="132.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">UL-01 立项三维建线·双格式图档审阅与网页端</text>
+    <text x="24.0" y="148.0" font-size="11.5" font-weight="700" fill="var(--al-ink, #18181B)">一键定锁</text>
+    <text x="24.0" y="165.0" font-size="10.5" fill="var(--al-muted, #52525B)">从需求或既有账本建立三维基线，左图右文档对照审阅…</text>
+  </g>
+  <g class="svg-node" data-node-id="PRD-002">
+    <title>PRD-002 · UL-02 日常会话防失忆三保险注入·焦点认领与实验沙盒白名单 — 点击查看详细解释</title>
+    <rect class="card-main" x="12.0" y="184.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="12.0" y="184.0" width="5" height="76" rx="2" fill="var(--al-verified, #15803D)"/>
+    <text x="24.0" y="202.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-verified, #15803D)">PRD-002</text>
+    <rect x="270.0" y="190.0" width="68" height="15" rx="3" fill="var(--al-verified_tint, #DCFCE7)"/>
+    <text x="304.0" y="201.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-verified, #15803D)">已验真</text>
+    <text x="24.0" y="220.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">UL-02 日常会话防失忆三保险注入·焦点认领与</text>
+    <text x="24.0" y="236.0" font-size="11.5" font-weight="700" fill="var(--al-ink, #18181B)">实验沙盒白名单</text>
+    <text x="24.0" y="253.0" font-size="10.5" fill="var(--al-muted, #52525B)">新开、恢复历史会话或网页中途拍板后 100% 自动同步…</text>
+  </g>
+  <g class="svg-node" data-node-id="PRD-003">
+    <title>PRD-003 · UL-03 动刀越界实时预警 (PreToolUse/PostInvocation) 与改动三维体检 — 点击查看详细解释</title>
+    <rect class="card-main" x="12.0" y="272.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="12.0" y="272.0" width="5" height="76" rx="2" fill="var(--al-verified, #15803D)"/>
+    <text x="24.0" y="290.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-verified, #15803D)">PRD-003</text>
+    <rect x="270.0" y="278.0" width="68" height="15" rx="3" fill="var(--al-verified_tint, #DCFCE7)"/>
+    <text x="304.0" y="289.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-verified, #15803D)">已验真</text>
+    <text x="24.0" y="308.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">UL-03 动刀越界实时预警 (PreToolUse/PostInv</text>
+    <text x="24.0" y="324.0" font-size="11.5" font-weight="700" fill="var(--al-ink, #18181B)">ocation) 与改动三维体检</text>
+    <text x="24.0" y="341.0" font-size="10.5" fill="var(--al-muted, #52525B)">触碰锁定提示词当刻弹窗确认、越出焦点去重提醒，收…</text>
+  </g>
+  <g class="svg-node" data-node-id="PRD-004">
+    <title>PRD-004 · UL-04 受控基线变更单申请 (PAMD-*) 与网页端一键批准/驳回拍板 — 点击查看详细解释</title>
+    <rect class="card-main" x="12.0" y="360.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="12.0" y="360.0" width="5" height="76" rx="2" fill="var(--al-active, #B45309)"/>
+    <text x="24.0" y="378.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-active, #B45309)">PRD-004</text>
+    <rect x="270.0" y="366.0" width="68" height="15" rx="3" fill="var(--al-active_tint, #FEF3C7)"/>
+    <text x="304.0" y="377.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-active, #B45309)">已实现·待验…</text>
+    <text x="24.0" y="396.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">UL-04 受控基线变更单申请 (PAMD-*) 与网页端</text>
+    <text x="24.0" y="412.0" font-size="11.5" font-weight="700" fill="var(--al-ink, #18181B)">一键批准/驳回拍板</text>
+    <text x="24.0" y="429.0" font-size="10.5" fill="var(--al-muted, #52525B)">AI 确需调整锁定逻辑或提示词时提交待审变更单，由…</text>
+  </g>
+  <g class="svg-node" data-node-id="PRD-005">
+    <title>PRD-005 · UL-05 工作流与内联系统提示词 4 模式提取·防复发反例与双栏 Diff 时光机 — 点击查看详细解释</title>
+    <rect class="card-main" x="12.0" y="448.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="12.0" y="448.0" width="5" height="76" rx="2" fill="var(--al-verified, #15803D)"/>
+    <text x="24.0" y="466.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-verified, #15803D)">PRD-005</text>
+    <rect x="270.0" y="454.0" width="68" height="15" rx="3" fill="var(--al-verified_tint, #DCFCE7)"/>
+    <text x="304.0" y="465.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-verified, #15803D)">已验真</text>
+    <text x="24.0" y="484.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">UL-05 工作流与内联系统提示词 4 模式提取·</text>
+    <text x="24.0" y="500.0" font-size="11.5" font-weight="700" fill="var(--al-ink, #18181B)">防复发反例与双栏 Diff 时光机</text>
+    <text x="24.0" y="517.0" font-size="10.5" fill="var(--al-muted, #52525B)">怀疑软件工作流或代码内联提示词写偏时，对照当初设…</text>
+  </g>
+  <g class="svg-node" data-node-id="PRD-006">
+    <title>PRD-006 · UL-06 三线实测证据门禁与轻量物理锚点失步校准 — 点击查看详细解释</title>
+    <rect class="card-main" x="12.0" y="536.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="12.0" y="536.0" width="5" height="76" rx="2" fill="var(--al-verified, #15803D)"/>
+    <text x="24.0" y="554.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-verified, #15803D)">PRD-006</text>
+    <rect x="270.0" y="542.0" width="68" height="15" rx="3" fill="var(--al-verified_tint, #DCFCE7)"/>
+    <text x="304.0" y="553.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-verified, #15803D)">已验真</text>
+    <text x="24.0" y="572.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">UL-06 三线实测证据门禁与轻量物理锚点失步校</text>
+    <text x="24.0" y="588.0" font-size="11.5" font-weight="700" fill="var(--al-ink, #18181B)">准</text>
+    <text x="24.0" y="605.0" font-size="10.5" fill="var(--al-muted, #52525B)">区分已写代码待验真 (75%封顶) 与三线实测验真 (100…</text>
+  </g>
+  <g class="svg-node" data-node-id="PRD-007">
+    <title>PRD-007 · UL-07 多 Session 跟随常驻角落领航卡与审核焦点驱动三视角 Web 工作台协同 — 点击查看详细解释</title>
+    <rect class="card-main" x="12.0" y="624.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="12.0" y="624.0" width="5" height="76" rx="2" fill="var(--al-verified, #15803D)"/>
+    <text x="24.0" y="642.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-verified, #15803D)">PRD-007</text>
+    <rect x="270.0" y="630.0" width="68" height="15" rx="3" fill="var(--al-verified_tint, #DCFCE7)"/>
+    <text x="304.0" y="641.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-verified, #15803D)">已验真</text>
+    <text x="24.0" y="660.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">UL-07 多 Session 跟随常驻角落领航卡与审核</text>
+    <text x="24.0" y="676.0" font-size="11.5" font-weight="700" fill="var(--al-ink, #18181B)">焦点驱动三视角 Web 工作台协同</text>
+    <text x="24.0" y="693.0" font-size="10.5" fill="var(--al-muted, #52525B)">在 2K/4K 桌面右下角以清晰舒展的常驻领航卡实时跟…</text>
+  </g>
+  <rect x="388.0" y="1246.0" width="160" height="40" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-indigo, #4338CA)" stroke-width="1.8"/>
+  <text x="468.0" y="1271.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--al-indigo, #4338CA)">2. 功能·工作流·提示词</text>
+  <g class="svg-node" data-node-id="FN-001">
+    <title>FN-001 · REQ-02/04 V2 Schema·PAMD 待审变更状态机·人工批注与物理失步校准 — 点击查看详细解释</title>
+    <rect class="card-main" x="12.0" y="744.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="12.0" y="744.0" width="5" height="76" rx="2" fill="var(--al-verified, #15803D)"/>
+    <text x="24.0" y="762.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-verified, #15803D)">FN-001</text>
+    <rect x="270.0" y="750.0" width="68" height="15" rx="3" fill="var(--al-verified_tint, #DCFCE7)"/>
+    <text x="304.0" y="761.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-verified, #15803D)">已验真</text>
+    <text x="24.0" y="780.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">REQ-02/04 V2 Schema·PAMD 待审变更状态机·</text>
+    <text x="24.0" y="796.0" font-size="11.5" font-weight="700" fill="var(--al-ink, #18181B)">人工批注与物理失步校准</text>
+    <text x="24.0" y="813.0" font-size="10.5" fill="var(--al-muted, #52525B)">支持自动迁移 V2 数据、提交/批准/驳回待审变更单 (…</text>
+  </g>
+  <g class="svg-node" data-node-id="FN-002">
+    <title>FN-002 · REQ-03 Python/TS 四模式内联提示词与工作流提取及双栏行对齐 Diff — 点击查看详细解释</title>
+    <rect class="card-main" x="12.0" y="832.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="12.0" y="832.0" width="5" height="76" rx="2" fill="var(--al-verified, #15803D)"/>
+    <text x="24.0" y="850.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-verified, #15803D)">FN-002</text>
+    <rect x="270.0" y="838.0" width="68" height="15" rx="3" fill="var(--al-verified_tint, #DCFCE7)"/>
+    <text x="304.0" y="849.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-verified, #15803D)">已验真</text>
+    <text x="24.0" y="868.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">REQ-03 Python/TS 四模式内联提示词与工作流</text>
+    <text x="24.0" y="884.0" font-size="11.5" font-weight="700" fill="var(--al-ink, #18181B)">提取及双栏行对齐 Diff</text>
+    <text x="24.0" y="901.0" font-size="10.5" fill="var(--al-muted, #52525B)">支持 file、file_markers、python_ast_symbol、ts_j…</text>
+  </g>
+  <g class="svg-node" data-node-id="FN-003">
+    <title>FN-003 · REQ-05 SVG + Mermaid (.mmd) 双格式架构图·可折叠导图数据与解释文档引擎 — 点击查看详细解释</title>
+    <rect class="card-main" x="12.0" y="920.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="12.0" y="920.0" width="5" height="76" rx="2" fill="var(--al-verified, #15803D)"/>
+    <text x="24.0" y="938.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-verified, #15803D)">FN-003</text>
+    <rect x="270.0" y="926.0" width="68" height="15" rx="3" fill="var(--al-verified_tint, #DCFCE7)"/>
+    <text x="304.0" y="937.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-verified, #15803D)">已验真</text>
+    <text x="24.0" y="956.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">REQ-05 SVG + Mermaid (.mmd) 双格式架构图·</text>
+    <text x="24.0" y="972.0" font-size="11.5" font-weight="700" fill="var(--al-ink, #18181B)">可折叠导图数据与解释文档引擎</text>
+    <text x="24.0" y="989.0" font-size="10.5" fill="var(--al-muted, #52525B)">同源生成零碰撞 SVG 与 Mermaid 流程图/导图、可折…</text>
+  </g>
+  <g class="svg-node" data-node-id="FN-004">
+    <title>FN-004 · REQ-06 沙盒白名单·生产/测试解耦分离·四级使用逻辑与 8 关合规审计 — 点击查看详细解释</title>
+    <rect class="card-main" x="12.0" y="1008.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="12.0" y="1008.0" width="5" height="76" rx="2" fill="var(--al-verified, #15803D)"/>
+    <text x="24.0" y="1026.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-verified, #15803D)">FN-004</text>
+    <rect x="270.0" y="1014.0" width="68" height="15" rx="3" fill="var(--al-verified_tint, #DCFCE7)"/>
+    <text x="304.0" y="1025.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-verified, #15803D)">已验真</text>
+    <text x="24.0" y="1044.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">REQ-06 沙盒白名单·生产/测试解耦分离·四级</text>
+    <text x="24.0" y="1060.0" font-size="11.5" font-weight="700" fill="var(--al-ink, #18181B)">使用逻辑与 8 关合规审计</text>
+    <text x="24.0" y="1077.0" font-size="10.5" fill="var(--al-muted, #52525B)">豁免实验沙盒临时文件、区分测试与生产跨层引用，接…</text>
+  </g>
+  <g class="svg-node" data-node-id="FN-005">
+    <title>FN-005 · REQ-07 防注入失败三保险与 Antigravity 五事件生命周期卡口 — 点击查看详细解释</title>
+    <rect class="card-main" x="12.0" y="1096.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="12.0" y="1096.0" width="5" height="76" rx="2" fill="var(--al-verified, #15803D)"/>
+    <text x="24.0" y="1114.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-verified, #15803D)">FN-005</text>
+    <rect x="270.0" y="1102.0" width="68" height="15" rx="3" fill="var(--al-verified_tint, #DCFCE7)"/>
+    <text x="304.0" y="1113.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-verified, #15803D)">已验真</text>
+    <text x="24.0" y="1132.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">REQ-07 防注入失败三保险与 Antigravity 五事</text>
+    <text x="24.0" y="1148.0" font-size="11.5" font-weight="700" fill="var(--al-ink, #18181B)">件生命周期卡口</text>
+    <text x="24.0" y="1165.0" font-size="10.5" fill="var(--al-muted, #52525B)">通过常驻规则 + SessionStart 全量注入 + PreInvoca…</text>
+  </g>
+  <g class="svg-node" data-node-id="FN-006">
+    <title>FN-006 · REQ-09 多 Session 独立归因跟随引擎与可缩放常驻角落领航卡 (corner_hud*.py) — 点击查看详细解释</title>
+    <rect class="card-main" x="12.0" y="1184.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="12.0" y="1184.0" width="5" height="76" rx="2" fill="var(--al-verified, #15803D)"/>
+    <text x="24.0" y="1202.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-verified, #15803D)">FN-006</text>
+    <rect x="270.0" y="1190.0" width="68" height="15" rx="3" fill="var(--al-verified_tint, #DCFCE7)"/>
+    <text x="304.0" y="1201.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-verified, #15803D)">已验真</text>
+    <text x="24.0" y="1220.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">REQ-09 多 Session 独立归因跟随引擎与可缩放</text>
+    <text x="24.0" y="1236.0" font-size="11.5" font-weight="700" fill="var(--al-ink, #18181B)">常驻角落领航卡 (corner_hud*.py)</text>
+    <text x="24.0" y="1253.0" font-size="10.5" fill="var(--al-muted, #52525B)">实现 .anchorline/session_tracks.json 单项目多会…</text>
+  </g>
+  <g class="svg-node" data-node-id="FN-007">
+    <title>FN-007 · 单端口多项目版本3六标签工作台总台 — 点击查看详细解释</title>
+    <rect class="card-main" x="12.0" y="1272.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="12.0" y="1272.0" width="5" height="76" rx="2" fill="var(--al-verified, #15803D)"/>
+    <text x="24.0" y="1290.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-verified, #15803D)">FN-007</text>
+    <rect x="270.0" y="1278.0" width="68" height="15" rx="3" fill="var(--al-verified_tint, #DCFCE7)"/>
+    <text x="304.0" y="1289.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-verified, #15803D)">已验真</text>
+    <text x="24.0" y="1308.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">单端口多项目版本3六标签工作台总台</text>
+    <text x="24.0" y="1325.0" font-size="10.5" fill="var(--al-muted, #52525B)">提供本地守护 HTTP+SSE+CSRF 服务，支持网页定锁/批…</text>
+  </g>
+  <g class="svg-node" data-node-id="FN-008">
+    <title>FN-008 · REQ-12/13 MCP V2 与 CLI V2 全工具集·双端自动化测试与三线视觉封版 — 点击查看详细解释</title>
+    <rect class="card-main" x="12.0" y="1360.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="12.0" y="1360.0" width="5" height="76" rx="2" fill="var(--al-verified, #15803D)"/>
+    <text x="24.0" y="1378.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-verified, #15803D)">FN-008</text>
+    <rect x="270.0" y="1366.0" width="68" height="15" rx="3" fill="var(--al-verified_tint, #DCFCE7)"/>
+    <text x="304.0" y="1377.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-verified, #15803D)">已验真</text>
+    <text x="24.0" y="1396.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">REQ-12/13 MCP V2 与 CLI V2 全工具集·双端</text>
+    <text x="24.0" y="1412.0" font-size="11.5" font-weight="700" fill="var(--al-ink, #18181B)">自动化测试与三线视觉封版</text>
+    <text x="24.0" y="1429.0" font-size="10.5" fill="var(--al-muted, #52525B)">扩展 propose_amendment/annotate/open_web_canvas…</text>
+  </g>
+  <g class="svg-node" data-node-id="WF-001">
+    <title>WF-001 · V2 双格式架构图 (.svg+.mmd) 与双向锚定解释文档同源渲染流 — 点击查看详细解释</title>
+    <rect class="card-main" x="12.0" y="1448.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="12.0" y="1448.0" width="5" height="76" rx="2" fill="var(--al-verified, #15803D)"/>
+    <text x="24.0" y="1466.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-verified, #15803D)">WF-001</text>
+    <rect x="270.0" y="1454.0" width="68" height="15" rx="3" fill="var(--al-verified_tint, #DCFCE7)"/>
+    <text x="304.0" y="1465.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-verified, #15803D)">已验真</text>
+    <text x="24.0" y="1484.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">V2 双格式架构图 (.svg+.mmd) 与双向锚定解释</text>
+    <text x="24.0" y="1500.0" font-size="11.5" font-weight="700" fill="var(--al-ink, #18181B)">文档同源渲染流</text>
+    <text x="24.0" y="1517.0" font-size="10.5" fill="var(--al-muted, #52525B)">工作流 · 2 阶段守卫</text>
+  </g>
+  <g class="svg-node" data-node-id="WF-002">
+    <title>WF-002 · 四模式内联参照提取·沙盒豁免·8关路径合规审计流 — 点击查看详细解释</title>
+    <rect class="card-main" x="12.0" y="1536.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="12.0" y="1536.0" width="5" height="76" rx="2" fill="var(--al-verified, #15803D)"/>
+    <text x="24.0" y="1554.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-verified, #15803D)">WF-002</text>
+    <rect x="270.0" y="1542.0" width="68" height="15" rx="3" fill="var(--al-verified_tint, #DCFCE7)"/>
+    <text x="304.0" y="1553.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-verified, #15803D)">已验真</text>
+    <text x="24.0" y="1572.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">四模式内联参照提取·沙盒豁免·8关路径合规</text>
+    <text x="24.0" y="1588.0" font-size="11.5" font-weight="700" fill="var(--al-ink, #18181B)">审计流</text>
+    <text x="24.0" y="1605.0" font-size="10.5" fill="var(--al-muted, #52525B)">工作流 · 2 阶段守卫</text>
+  </g>
+  <g class="svg-node" data-node-id="PRM-001">
+    <title>PRM-001 · AnchorLine 最高基线宪章常驻规则 (rules/AGENTS.md) — 点击查看详细解释</title>
+    <rect class="card-main" x="12.0" y="1624.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="12.0" y="1624.0" width="5" height="76" rx="2" fill="var(--al-verified, #15803D)"/>
+    <text x="24.0" y="1642.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-verified, #15803D)">PRM-001</text>
+    <rect x="270.0" y="1630.0" width="68" height="15" rx="3" fill="var(--al-verified_tint, #DCFCE7)"/>
+    <text x="304.0" y="1641.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-verified, #15803D)">已验真</text>
+    <text x="24.0" y="1660.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">AnchorLine 最高基线宪章常驻规则 (rules/AGE</text>
+    <text x="24.0" y="1676.0" font-size="11.5" font-weight="700" fill="var(--al-ink, #18181B)">NTS.md)</text>
+    <text x="24.0" y="1693.0" font-size="10.5" fill="var(--al-muted, #52525B)">系统提示词 · 绑定 rules/AGENTS.md</text>
+  </g>
+  <g class="svg-node" data-node-id="PRM-002">
+    <title>PRM-002 · 独立最高基线审计官 (baseline-auditor) 系统提示词 — 点击查看详细解释</title>
+    <rect class="card-main" x="12.0" y="1712.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="12.0" y="1712.0" width="5" height="76" rx="2" fill="var(--al-verified, #15803D)"/>
+    <text x="24.0" y="1730.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-verified, #15803D)">PRM-002</text>
+    <rect x="270.0" y="1718.0" width="68" height="15" rx="3" fill="var(--al-verified_tint, #DCFCE7)"/>
+    <text x="304.0" y="1729.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-verified, #15803D)">已验真</text>
+    <text x="24.0" y="1748.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">独立最高基线审计官 (baseline-auditor) 系统</text>
+    <text x="24.0" y="1764.0" font-size="11.5" font-weight="700" fill="var(--al-ink, #18181B)">提示词</text>
+    <text x="24.0" y="1781.0" font-size="10.5" fill="var(--al-muted, #52525B)">系统提示词 · 绑定 agents/baseline-auditor.md</text>
+  </g>
+  <rect x="892.0" y="554.0" width="160" height="40" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="#0369A1" stroke-width="1.8"/>
+  <text x="972.0" y="579.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0369A1">3. 代码模块归属 (CD)</text>
+  <g class="svg-node" data-node-id="CD-001">
+    <title>CD-001 · 核心 Schema V2·自动迁移与双刻度诚实进度引擎 — 点击查看详细解释</title>
+    <rect class="card-main" x="1092.0" y="96.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="1092.0" y="96.0" width="5" height="76" rx="2" fill="var(--al-verified, #15803D)"/>
+    <text x="1104.0" y="114.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-verified, #15803D)">CD-001</text>
+    <rect x="1350.0" y="102.0" width="68" height="15" rx="3" fill="var(--al-verified_tint, #DCFCE7)"/>
+    <text x="1384.0" y="113.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-verified, #15803D)">已验真</text>
+    <text x="1104.0" y="132.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">核心 Schema V2·自动迁移与双刻度诚实进度引</text>
+    <text x="1104.0" y="148.0" font-size="11.5" font-weight="700" fill="var(--al-ink, #18181B)">擎</text>
+    <text x="1104.0" y="165.0" font-size="10.5" fill="var(--al-muted, #52525B)">负责模块路径：anchorline/__init__.py, anchorline…</text>
+  </g>
+  <g class="svg-node" data-node-id="CD-002">
+    <title>CD-002 · Python/TS 四模式源码提取器与双栏行级对齐 Diff — 点击查看详细解释</title>
+    <rect class="card-main" x="1092.0" y="184.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="1092.0" y="184.0" width="5" height="76" rx="2" fill="var(--al-verified, #15803D)"/>
+    <text x="1104.0" y="202.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-verified, #15803D)">CD-002</text>
+    <rect x="1350.0" y="190.0" width="68" height="15" rx="3" fill="var(--al-verified_tint, #DCFCE7)"/>
+    <text x="1384.0" y="201.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-verified, #15803D)">已验真</text>
+    <text x="1104.0" y="220.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">Python/TS 四模式源码提取器与双栏行级对齐 D</text>
+    <text x="1104.0" y="236.0" font-size="11.5" font-weight="700" fill="var(--al-ink, #18181B)">iff</text>
+    <text x="1104.0" y="253.0" font-size="10.5" fill="var(--al-muted, #52525B)">负责模块路径：anchorline/extractor.py</text>
+  </g>
+  <g class="svg-node" data-node-id="CD-003">
+    <title>CD-003 · 排他锁存储·PAMD/AMD 状态机·批注·失步校准与多项目注册表 — 点击查看详细解释</title>
+    <rect class="card-main" x="1092.0" y="272.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="1092.0" y="272.0" width="5" height="76" rx="2" fill="var(--al-verified, #15803D)"/>
+    <text x="1104.0" y="290.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-verified, #15803D)">CD-003</text>
+    <rect x="1350.0" y="278.0" width="68" height="15" rx="3" fill="var(--al-verified_tint, #DCFCE7)"/>
+    <text x="1384.0" y="289.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-verified, #15803D)">已验真</text>
+    <text x="1104.0" y="308.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">排他锁存储·PAMD/AMD 状态机·批注·失步校</text>
+    <text x="1104.0" y="324.0" font-size="11.5" font-weight="700" fill="var(--al-ink, #18181B)">准与多项目注册表</text>
+    <text x="1104.0" y="341.0" font-size="10.5" fill="var(--al-muted, #52525B)">负责模块路径：anchorline/store.py</text>
+  </g>
+  <g class="svg-node" data-node-id="CD-004">
+    <title>CD-004 · 正交 SVG + Mermaid (.mmd) 双格式图引擎与可折叠导图数据 — 点击查看详细解释</title>
+    <rect class="card-main" x="1092.0" y="360.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="1092.0" y="360.0" width="5" height="76" rx="2" fill="var(--al-verified, #15803D)"/>
+    <text x="1104.0" y="378.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-verified, #15803D)">CD-004</text>
+    <rect x="1350.0" y="366.0" width="68" height="15" rx="3" fill="var(--al-verified_tint, #DCFCE7)"/>
+    <text x="1384.0" y="377.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-verified, #15803D)">已验真</text>
+    <text x="1104.0" y="396.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">正交 SVG + Mermaid (.mmd) 双格式图引擎与可</text>
+    <text x="1104.0" y="412.0" font-size="11.5" font-weight="700" fill="var(--al-ink, #18181B)">折叠导图数据</text>
+    <text x="1104.0" y="429.0" font-size="10.5" fill="var(--al-muted, #52525B)">负责模块路径：anchorline/diagrams.py, anchorline…</text>
+  </g>
+  <g class="svg-node" data-node-id="CD-005">
+    <title>CD-005 · 双向锚定解释文档套件生成·无状态产物编排与保鲜校验器 — 点击查看详细解释</title>
+    <rect class="card-main" x="1092.0" y="448.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="1092.0" y="448.0" width="5" height="76" rx="2" fill="var(--al-verified, #15803D)"/>
+    <text x="1104.0" y="466.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-verified, #15803D)">CD-005</text>
+    <rect x="1350.0" y="454.0" width="68" height="15" rx="3" fill="var(--al-verified_tint, #DCFCE7)"/>
+    <text x="1384.0" y="465.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-verified, #15803D)">已验真</text>
+    <text x="1104.0" y="484.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">双向锚定解释文档套件生成·无状态产物编排与</text>
+    <text x="1104.0" y="500.0" font-size="11.5" font-weight="700" fill="var(--al-ink, #18181B)">保鲜校验器</text>
+    <text x="1104.0" y="517.0" font-size="10.5" fill="var(--al-muted, #52525B)">负责模块路径：anchorline/docs_gen.py, anchorline…</text>
+  </g>
+  <g class="svg-node" data-node-id="CD-006">
+    <title>CD-006 · 沙盒豁免·生产/测试分离解耦·8关合规与内联参照审计器 — 点击查看详细解释</title>
+    <rect class="card-main" x="1092.0" y="536.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="1092.0" y="536.0" width="5" height="76" rx="2" fill="var(--al-verified, #15803D)"/>
+    <text x="1104.0" y="554.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-verified, #15803D)">CD-006</text>
+    <rect x="1350.0" y="542.0" width="68" height="15" rx="3" fill="var(--al-verified_tint, #DCFCE7)"/>
+    <text x="1384.0" y="553.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-verified, #15803D)">已验真</text>
+    <text x="1104.0" y="572.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">沙盒豁免·生产/测试分离解耦·8关合规与内联</text>
+    <text x="1104.0" y="588.0" font-size="11.5" font-weight="700" fill="var(--al-ink, #18181B)">参照审计器</text>
+    <text x="1104.0" y="605.0" font-size="10.5" fill="var(--al-muted, #52525B)">负责模块路径：anchorline/audit.py, anchorline/se…</text>
+  </g>
+  <g class="svg-node" data-node-id="CD-007">
+    <title>CD-007 · 防漏注入三保险与 Antigravity 五事件卡口·纯净插件配置包 — 点击查看详细解释</title>
+    <rect class="card-main" x="1092.0" y="624.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="1092.0" y="624.0" width="5" height="76" rx="2" fill="var(--al-verified, #15803D)"/>
+    <text x="1104.0" y="642.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-verified, #15803D)">CD-007</text>
+    <rect x="1350.0" y="630.0" width="68" height="15" rx="3" fill="var(--al-verified_tint, #DCFCE7)"/>
+    <text x="1384.0" y="641.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-verified, #15803D)">已验真</text>
+    <text x="1104.0" y="660.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">防漏注入三保险与 Antigravity 五事件卡口·</text>
+    <text x="1104.0" y="676.0" font-size="11.5" font-weight="700" fill="var(--al-ink, #18181B)">纯净插件配置包</text>
+    <text x="1104.0" y="693.0" font-size="10.5" fill="var(--al-muted, #52525B)">负责模块路径：hooks.json, hooks/**</text>
+  </g>
+  <g class="svg-node" data-node-id="CD-008">
+    <title>CD-008 · V1 产品与工程完整规格书套件 (docs/01~05) 与 M1/M2 交付契约 — 点击查看详细解释</title>
+    <rect class="card-main" x="1092.0" y="712.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="1092.0" y="712.0" width="5" height="76" rx="2" fill="var(--al-verified, #15803D)"/>
+    <text x="1104.0" y="730.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-verified, #15803D)">CD-008</text>
+    <rect x="1350.0" y="718.0" width="68" height="15" rx="3" fill="var(--al-verified_tint, #DCFCE7)"/>
+    <text x="1384.0" y="729.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-verified, #15803D)">已验真</text>
+    <text x="1104.0" y="748.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">V1 产品与工程完整规格书套件 (docs/01~05)</text>
+    <text x="1104.0" y="764.0" font-size="11.5" font-weight="700" fill="var(--al-ink, #18181B)">与 M1/M2 交付契约</text>
+    <text x="1104.0" y="781.0" font-size="10.5" fill="var(--al-muted, #52525B)">负责模块路径：docs/**</text>
+  </g>
+  <g class="svg-node" data-node-id="CD-009">
+    <title>CD-009 · 多 Session 跟随可缩放常驻角落领航卡 (corner_hud*.py) 与摘要模块 (capsule_ui.py) — 点击查看详细解释</title>
+    <rect class="card-main" x="1092.0" y="800.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="1092.0" y="800.0" width="5" height="76" rx="2" fill="var(--al-verified, #15803D)"/>
+    <text x="1104.0" y="818.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-verified, #15803D)">CD-009</text>
+    <rect x="1350.0" y="806.0" width="68" height="15" rx="3" fill="var(--al-verified_tint, #DCFCE7)"/>
+    <text x="1384.0" y="817.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-verified, #15803D)">已验真</text>
+    <text x="1104.0" y="836.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">多 Session 跟随可缩放常驻角落领航卡 (corne</text>
+    <text x="1104.0" y="852.0" font-size="11.5" font-weight="700" fill="var(--al-ink, #18181B)">r_hud*.py) 与摘要模块 (capsule_ui.py)</text>
+    <text x="1104.0" y="869.0" font-size="10.5" fill="var(--al-muted, #52525B)">负责模块路径：anchorline/capsule_ui.py, anchorli…</text>
+  </g>
+  <g class="svg-node" data-node-id="CD-010">
+    <title>CD-010 · 单端口多项目版本3工作台总台 — 点击查看详细解释</title>
+    <rect class="card-main" x="1092.0" y="888.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="1092.0" y="888.0" width="5" height="76" rx="2" fill="var(--al-verified, #15803D)"/>
+    <text x="1104.0" y="906.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-verified, #15803D)">CD-010</text>
+    <rect x="1350.0" y="894.0" width="68" height="15" rx="3" fill="var(--al-verified_tint, #DCFCE7)"/>
+    <text x="1384.0" y="905.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-verified, #15803D)">已验真</text>
+    <text x="1104.0" y="924.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">单端口多项目版本3工作台总台</text>
+    <text x="1104.0" y="941.0" font-size="10.5" fill="var(--al-muted, #52525B)">负责模块路径：anchorline/web_hub.py, anchorline/…</text>
+  </g>
+  <g class="svg-node" data-node-id="CD-011">
+    <title>CD-011 · MCP Server V2·CLI V2 与 M1/M2 全量测试套件 — 点击查看详细解释</title>
+    <rect class="card-main" x="1092.0" y="976.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="1092.0" y="976.0" width="5" height="76" rx="2" fill="var(--al-verified, #15803D)"/>
+    <text x="1104.0" y="994.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-verified, #15803D)">CD-011</text>
+    <rect x="1350.0" y="982.0" width="68" height="15" rx="3" fill="var(--al-verified_tint, #DCFCE7)"/>
+    <text x="1384.0" y="993.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-verified, #15803D)">已验真</text>
+    <text x="1104.0" y="1012.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">MCP Server V2·CLI V2 与 M1/M2 全量测试套</text>
+    <text x="1104.0" y="1028.0" font-size="11.5" font-weight="700" fill="var(--al-ink, #18181B)">件</text>
+    <text x="1104.0" y="1045.0" font-size="10.5" fill="var(--al-muted, #52525B)">负责模块路径：anchorline/mcp_server.py, anchorli…</text>
+  </g>
+  <rect x="892.0" y="1422.0" width="160" height="40" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-drift, #B91C1C)" stroke-width="1.8"/>
+  <text x="972.0" y="1447.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--al-drift, #B91C1C)">4. 阶段路线与禁区红线</text>
+  <g class="svg-node" data-node-id="BND-001">
+    <title>BND-001 · 核心包与 Web 总台零第三方强依赖边界 — 点击查看详细解释</title>
+    <rect class="card-main" x="1092.0" y="1096.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="1092.0" y="1096.0" width="5" height="76" rx="2" fill="var(--al-drift, #B91C1C)"/>
+    <text x="1104.0" y="1114.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-drift, #B91C1C)">BND-001</text>
+    <rect x="1350.0" y="1102.0" width="68" height="15" rx="3" fill="var(--al-drift_tint, #FEE2E2)"/>
+    <text x="1384.0" y="1113.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-drift, #B91C1C)">禁区红线</text>
+    <text x="1104.0" y="1132.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">核心包与 Web 总台零第三方强依赖边界</text>
+    <text x="1104.0" y="1149.0" font-size="10.5" fill="var(--al-muted, #52525B)">红线禁区 · anchorline 核心包、MCP 服务与本地 We…</text>
+  </g>
+  <g class="svg-node" data-node-id="BND-002">
+    <title>BND-002 · 外部治理账本与宿主私有配置只读红线 — 点击查看详细解释</title>
+    <rect class="card-main" x="1092.0" y="1184.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="1092.0" y="1184.0" width="5" height="76" rx="2" fill="var(--al-drift, #B91C1C)"/>
+    <text x="1104.0" y="1202.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-drift, #B91C1C)">BND-002</text>
+    <rect x="1350.0" y="1190.0" width="68" height="15" rx="3" fill="var(--al-drift_tint, #FEE2E2)"/>
+    <text x="1384.0" y="1201.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-drift, #B91C1C)">禁区红线</text>
+    <text x="1104.0" y="1220.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">外部治理账本与宿主私有配置只读红线</text>
+    <text x="1104.0" y="1237.0" font-size="10.5" fill="var(--al-muted, #52525B)">红线禁区 · 严禁反向修改 .project-to-act 账本、…</text>
+  </g>
+  <g class="svg-node" data-node-id="BND-003">
+    <title>BND-003 · 最高基线锁定契约禁暗改铁律 — 点击查看详细解释</title>
+    <rect class="card-main" x="1092.0" y="1272.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="1092.0" y="1272.0" width="5" height="76" rx="2" fill="var(--al-drift, #B91C1C)"/>
+    <text x="1104.0" y="1290.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-drift, #B91C1C)">BND-003</text>
+    <rect x="1350.0" y="1278.0" width="68" height="15" rx="3" fill="var(--al-drift_tint, #FEE2E2)"/>
+    <text x="1384.0" y="1289.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-drift, #B91C1C)">禁区红线</text>
+    <text x="1104.0" y="1308.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">最高基线锁定契约禁暗改铁律</text>
+    <text x="1104.0" y="1325.0" font-size="10.5" fill="var(--al-muted, #52525B)">红线禁区 · 凡定锁后的产品使用逻辑(PRD-*)、功能…</text>
+  </g>
+  <g class="svg-node" data-node-id="MS-01">
+    <title>MS-01 · Stage 1 · V2 数据底座·4模式内联提取与 PAMD/批注存储状态机 — 点击查看详细解释</title>
+    <rect class="card-main" x="1092.0" y="1360.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="1092.0" y="1360.0" width="5" height="76" rx="2" fill="var(--al-verified, #15803D)"/>
+    <text x="1104.0" y="1378.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-verified, #15803D)">MS-01</text>
+    <rect x="1350.0" y="1366.0" width="68" height="15" rx="3" fill="var(--al-verified_tint, #DCFCE7)"/>
+    <text x="1384.0" y="1377.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-verified, #15803D)">已验真</text>
+    <text x="1104.0" y="1396.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">Stage 1 · V2 数据底座·4模式内联提取与 PA</text>
+    <text x="1104.0" y="1412.0" font-size="11.5" font-weight="700" fill="var(--al-ink, #18181B)">MD/批注存储状态机</text>
+    <text x="1104.0" y="1429.0" font-size="10.5" fill="var(--al-muted, #52525B)">落地 Schema V2、Python/TS 内联提示词提取器、PAMD…</text>
+  </g>
+  <g class="svg-node" data-node-id="MS-02">
+    <title>MS-02 · Stage 2 · SVG+Mermaid 双格式图档·8关审计与五事件防漏注入卡口 — 点击查看详细解释</title>
+    <rect class="card-main" x="1092.0" y="1448.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="1092.0" y="1448.0" width="5" height="76" rx="2" fill="var(--al-verified, #15803D)"/>
+    <text x="1104.0" y="1466.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-verified, #15803D)">MS-02</text>
+    <rect x="1350.0" y="1454.0" width="68" height="15" rx="3" fill="var(--al-verified_tint, #DCFCE7)"/>
+    <text x="1384.0" y="1465.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-verified, #15803D)">已验真</text>
+    <text x="1104.0" y="1484.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">Stage 2 · SVG+Mermaid 双格式图档·8关审计</text>
+    <text x="1104.0" y="1500.0" font-size="11.5" font-weight="700" fill="var(--al-ink, #18181B)">与五事件防漏注入卡口</text>
+    <text x="1104.0" y="1517.0" font-size="10.5" fill="var(--al-muted, #52525B)">落地 .svg+.mmd 双格式图档、沙盒白名单、生产/测试…</text>
+  </g>
+  <g class="svg-node" data-node-id="MS-03">
+    <title>MS-03 · Stage 3 · Antigravity 侧边栏紧凑摘要舱 (capsule_ui.py) — 点击查看详细解释</title>
+    <rect class="card-main" x="1092.0" y="1536.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="1092.0" y="1536.0" width="5" height="76" rx="2" fill="var(--al-verified, #15803D)"/>
+    <text x="1104.0" y="1554.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-verified, #15803D)">MS-03</text>
+    <rect x="1350.0" y="1542.0" width="68" height="15" rx="3" fill="var(--al-verified_tint, #DCFCE7)"/>
+    <text x="1384.0" y="1553.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-verified, #15803D)">已验真</text>
+    <text x="1104.0" y="1572.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">Stage 3 · Antigravity 侧边栏紧凑摘要舱 (c</text>
+    <text x="1104.0" y="1588.0" font-size="11.5" font-weight="700" fill="var(--al-ink, #18181B)">apsule_ui.py)</text>
+    <text x="1104.0" y="1605.0" font-size="10.5" fill="var(--al-muted, #52525B)">完成 360px–440px 专属窄屏侧边栏 MCP App 摘要舱…</text>
+  </g>
+  <g class="svg-node" data-node-id="MS-04">
+    <title>MS-04 · Stage 4 · 127.0.0.1:18920 单端口多项目实时 Web 大屏总台与 MCP V2 — 点击查看详细解释</title>
+    <rect class="card-main" x="1092.0" y="1624.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="1092.0" y="1624.0" width="5" height="76" rx="2" fill="var(--al-verified, #15803D)"/>
+    <text x="1104.0" y="1642.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-verified, #15803D)">MS-04</text>
+    <rect x="1350.0" y="1630.0" width="68" height="15" rx="3" fill="var(--al-verified_tint, #DCFCE7)"/>
+    <text x="1384.0" y="1641.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-verified, #15803D)">已验真</text>
+    <text x="1104.0" y="1660.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">Stage 4 · 127.0.0.1:18920 单端口多项目实</text>
+    <text x="1104.0" y="1676.0" font-size="11.5" font-weight="700" fill="var(--al-ink, #18181B)">时 Web 大屏总台与 MCP V2</text>
+    <text x="1104.0" y="1693.0" font-size="10.5" fill="var(--al-muted, #52525B)">落地 ThreadingHTTPServer + CSRF + SSE 实时热刷 +…</text>
+  </g>
+  <g class="svg-node" data-node-id="MS-05">
+    <title>MS-05 · Stage 5 · 双端 Playwright 真实渲染核验·插件同步与 V1 正式定锁封板 — 点击查看详细解释</title>
+    <rect class="card-main" x="1092.0" y="1712.0" width="336" height="76" rx="6" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1.1"/>
+    <rect x="1092.0" y="1712.0" width="5" height="76" rx="2" fill="var(--al-verified, #15803D)"/>
+    <text x="1104.0" y="1730.0" class="mono" font-size="10.5" font-weight="700" fill="var(--al-verified, #15803D)">MS-05</text>
+    <rect x="1350.0" y="1718.0" width="68" height="15" rx="3" fill="var(--al-verified_tint, #DCFCE7)"/>
+    <text x="1384.0" y="1729.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--al-verified, #15803D)">已验真</text>
+    <text x="1104.0" y="1748.0" font-size="12" font-weight="700" fill="var(--al-ink, #18181B)">Stage 5 · 双端 Playwright 真实渲染核验·</text>
+    <text x="1104.0" y="1764.0" font-size="11.5" font-weight="700" fill="var(--al-ink, #18181B)">插件同步与 V1 正式定锁封板</text>
+    <text x="1104.0" y="1781.0" font-size="10.5" fill="var(--al-muted, #52525B)">完成侧边栏摘要舱与本地 Web 大屏多视口明暗主题截…</text>
+  </g>
+  <rect x="48" y="1820" width="1344" height="32" rx="4" fill="var(--al-surface, #FFFFFF)" stroke="var(--al-rule, #D4D4D8)" stroke-width="1"/>
+  <text x="64" y="1840" font-size="11" fill="var(--al-muted, #52525B)">操作提示：鼠标滚轮无级缩放 · 按住空白处拖动平移 · 点击任意卡片立即在下方/侧栏展开该节点的完整白话解释、设计初衷与代码契约</text>
+</svg>

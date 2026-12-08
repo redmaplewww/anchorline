@@ -1,0 +1,101 @@
+%% anchorline-source-sha256: 57d63d4415820e96efa2d43d3251128d3f2c4c8b65034e34201d4594a9fdd0fd
+%% anchorline-mmd-sha256: 40e5ea41e7da3ec39a2160a5cefd88d268563edc7480e62cdbe134a5b67d4b32
+flowchart TB
+  subgraph L1_PRD["L1 产品使用逻辑 · PRD-*"]
+    PRD_001["PRD-001 · UL-01 立项三维建线·双格式图档审阅与网页端一键定锁"]
+    PRD_002["PRD-002 · UL-02 日常会话防失忆三保险注入·焦点认领与实验沙盒白名单"]
+    PRD_003["PRD-003 · UL-03 动刀越界实时预警 (PreToolUse/PostInvocation) 与改动三维体检"]
+    PRD_004["PRD-004 · UL-04 受控基线变更单申请 (PAMD-*) 与网页端一键批准/驳回拍板"]
+    PRD_005["PRD-005 · UL-05 工作流与内联系统提示词 4 模式提取·防复发反例与双栏 Diff 时光机"]
+    PRD_006["PRD-006 · UL-06 三线实测证据门禁与轻量物理锚点失步校准"]
+    PRD_007["PRD-007 · UL-07 多 Session 跟随常驻角落领航卡与审核焦点驱动三视角 Web 工作台协同"]
+  end
+  subgraph L2_FN["L2 功能契约 · 工作流 · 系统提示词 · FN-* / WF-* / PRM-*"]
+    FN_001["FN-001 · REQ-02/04 V2 Schema·PAMD 待审变更状态机·人工批注与物理失步校准"]
+    FN_002["FN-002 · REQ-03 Python/TS 四模式内联提示词与工作流提取及双栏行对齐 Diff"]
+    FN_003["FN-003 · REQ-05 SVG + Mermaid (.mmd) 双格式架构图·可折叠导图数据与解释文档引擎"]
+    FN_004["FN-004 · REQ-06 沙盒白名单·生产/测试解耦分离·四级使用逻辑与 8 关合规审计"]
+    FN_005["FN-005 · REQ-07 防注入失败三保险与 Antigravity 五事件生命周期卡口"]
+    FN_006["FN-006 · REQ-09 多 Session 独立归因跟随引擎与可缩放常驻角落领航卡 (corner_hud*.p"]
+    FN_007["FN-007 · REQ-10/11 127.0.0.1 多项目实时 Web 总台与审核焦点驱动三视角蓝图工作台"]
+    FN_008["FN-008 · REQ-12/13 MCP V2 与 CLI V2 全工具集·双端自动化测试与三线视觉封版"]
+    WF_001["WF-001 · V2 双格式架构图 (.svg+.mmd) 与双向锚定解释文档同源渲染流"]
+    WF_002["WF-002 · 四模式内联参照提取·沙盒豁免·8关路径合规审计流"]
+    PRM_001["PRM-001 · AnchorLine 最高基线宪章常驻规则 (rules/AGENTS.md)"]
+    PRM_002["PRM-002 · 独立最高基线审计官 (baseline-auditor) 系统提示词"]
+  end
+  subgraph L3_CD["L3 代码模块边界 · CD-*"]
+    CD_001["CD-001 · 核心 Schema V2·自动迁移与双刻度诚实进度引擎"]
+    CD_002["CD-002 · Python/TS 四模式源码提取器与双栏行级对齐 Diff"]
+    CD_003["CD-003 · 排他锁存储·PAMD/AMD 状态机·批注·失步校准与多项目注册表"]
+    CD_004["CD-004 · 正交 SVG + Mermaid (.mmd) 双格式图引擎与可折叠导图数据"]
+    CD_005["CD-005 · 双向锚定解释文档套件生成·无状态产物编排与保鲜校验器"]
+    CD_006["CD-006 · 沙盒豁免·生产/测试分离解耦·8关合规与内联参照审计器"]
+    CD_007["CD-007 · 防漏注入三保险与 Antigravity 五事件卡口·纯净插件配置包"]
+    CD_008["CD-008 · V1 产品与工程完整规格书套件 (docs/01~05) 与 M1/M2 交付契约"]
+    CD_009["CD-009 · 多 Session 跟随可缩放常驻角落领航卡 (corner_hud*.py) 与摘要模块 (caps"]
+    CD_010["CD-010 · 127.0.0.1:18920 审核焦点驱动三视角蓝图工作台与同源安全源码/Diff 服务"]
+    CD_011["CD-011 · MCP Server V2·CLI V2 与 M1/M2 全量测试套件"]
+  end
+  subgraph BND["禁区红线与非目标边界 · BND-*"]
+    BND_001["BND-001 · 核心包与 Web 总台零第三方强依赖边界"]
+    BND_002["BND-002 · 外部治理账本与宿主私有配置只读红线"]
+    BND_003["BND-003 · 最高基线锁定契约禁暗改铁律"]
+  end
+  PRD_001 --> FN_001
+  PRD_004 --> FN_001
+  PRD_006 --> FN_001
+  PRD_007 --> FN_001
+  FN_001 --> CD_001
+  FN_001 --> CD_003
+  FN_001 --> CD_008
+  PRD_005 --> FN_002
+  FN_002 -.-> WF_002
+  FN_002 --> CD_002
+  PRD_001 --> FN_003
+  FN_003 -.-> WF_001
+  FN_003 --> CD_004
+  FN_003 --> CD_005
+  PRD_002 --> FN_004
+  PRD_003 --> FN_004
+  PRD_005 --> FN_004
+  PRD_006 --> FN_004
+  FN_004 -.-> WF_002
+  FN_004 -.-> PRM_001
+  FN_004 -.-> PRM_002
+  FN_004 --> CD_006
+  PRD_002 --> FN_005
+  PRD_003 --> FN_005
+  PRD_004 --> FN_005
+  FN_005 -.-> WF_002
+  FN_005 -.-> PRM_001
+  FN_005 --> CD_007
+  PRD_007 --> FN_006
+  FN_006 --> CD_009
+  FN_006 --> CD_005
+  PRD_001 --> FN_007
+  PRD_003 --> FN_007
+  PRD_004 --> FN_007
+  PRD_005 --> FN_007
+  PRD_007 --> FN_007
+  FN_007 -.-> WF_001
+  FN_007 -.-> WF_002
+  FN_007 --> CD_010
+  PRD_001 --> FN_008
+  PRD_004 --> FN_008
+  PRD_006 --> FN_008
+  PRD_007 --> FN_008
+  FN_008 -.-> WF_001
+  FN_008 -.-> WF_002
+  FN_008 -.-> PRM_001
+  FN_008 -.-> PRM_002
+  FN_008 --> CD_008
+  FN_008 --> CD_011
+  classDef st_verified fill:#DCFCE7,stroke:#15803D,color:#18181B
+  classDef st_active fill:#FEF3C7,stroke:#B45309,color:#18181B
+  classDef st_drift fill:#FEE2E2,stroke:#B91C1C,color:#18181B
+  classDef st_planned fill:#F4F4F5,stroke:#52525B,color:#18181B
+  classDef st_delta fill:#FFEDD5,stroke:#C2410C,color:#18181B,stroke-width:2px
+  class CD_001,CD_002,CD_003,CD_004,CD_005,CD_006,CD_007,CD_008,CD_009,CD_010,CD_011,FN_001,FN_002,FN_003,FN_004,FN_005,FN_006,FN_007,FN_008,PRD_001,PRD_002,PRD_003,PRD_005,PRD_006,PRD_007,WF_001,WF_002 st_verified
+  class PRD_004 st_active
+  class BND_001,BND_002,BND_003,PRM_001,PRM_002 st_planned

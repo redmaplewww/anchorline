@@ -1,0 +1,44 @@
+{
+  "anchorline-supreme-guard": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python ./hooks/anchorline_hook.py session-start",
+        "timeout": 8
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "python ./hooks/anchorline_hook.py pre-invocation",
+        "timeout": 8
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "edit_file|write_file|multi_edit|replace_file_content|write_to_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python ./hooks/anchorline_hook.py pre-tool-use",
+            "timeout": 6
+          }
+        ]
+      }
+    ],
+    "PostInvocation": [
+      {
+        "type": "command",
+        "command": "python ./hooks/anchorline_hook.py post-invocation",
+        "timeout": 6
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python ./hooks/anchorline_hook.py stop",
+        "timeout": 10
+      }
+    ]
+  }
+}

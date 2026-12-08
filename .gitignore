@@ -1,0 +1,30 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+
+# Local Agent Shadow Memory (MapleMem) & personal workspace maps
+.agents/
+**/.agents/
+/AGENTS.md
+anchorline/AGENTS.md
+hooks/AGENTS.md
+scripts/AGENTS.md
+tests/AGENTS.md
+
+# Internal task dispatch specs & local verification sandboxes
+docs/zcode-tasks/
+scratch/
+playground/
+tmp/
+scripts/tmp/
+
+# Local runtime / per-machine AnchorLine session caches
+.anchorline/write.lock
+.anchorline/session_tracks.json
+.anchorline/sessions.json
+.anchorline/hook_runtime.json
+.anchorline/runtime_warnings.json
+.anchorline/baseline_texts.json

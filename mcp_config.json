@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "anchorline": {
+      "command": "python",
+      "args": [
+        "${PLUGIN_ROOT}/scripts/run_mcp.py"
+      ]
+    }
+  }
+}
